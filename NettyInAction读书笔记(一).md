@@ -57,16 +57,18 @@ NIO.2相比于NIO,提供了*CompletionHandler*处理器(和Netty处理方式比�
 - 臭名昭著的epoll问题.由于可能会返回无效状态,从而导致代码可能会陷入无限死循环.比如如下的代码:
 	```
 	while (true) {
-	int selected = selector.select(); #1
-	Set<SelectedKeys> readyKeys = selector.selectedKeys();
-	Iterator iterator = readyKeys.iterator(); #2
-	while (iterator.hasNext()) { #3
-	...
-	... #4
-	}
+		int selected = selector.select(); #1
+		Set<SelectedKeys> readyKeys = selector.selectedKeys();
+		Iterator iterator = readyKeys.iterator(); #2
+		while (iterator.hasNext()) { #3
+		...
+		... #4
+		}
 	}
 	```
+
 	`#1`和`#2`可能获取0和空迭代器,导致代码变为无限循环,空消耗CPU:
+
 	```
 	while (true) {
 		...
