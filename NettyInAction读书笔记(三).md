@@ -1,12 +1,12 @@
 ---
-Bootstrap or ServerBootstrap
-EventLoop
-EventLoopGroup
-ChannelPipeline
-Channel
-Future or ChannelFuture
-ChannelInitializer
-ChannelHandler
+- Bootstrap or ServerBootstrap
+- EventLoop
+- EventLoopGroup
+- ChannelPipeline
+- Channel
+- Future or ChannelFuture
+- ChannelInitializer
+- ChannelHandler
 
 ---
 ##Netty整体说明

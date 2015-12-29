@@ -1,9 +1,8 @@
 ---
-
-Netty架构
-为什么使用NIO
-Blocking vs Non-Blocking
-JDK NIO实现的问题和Netty的解决方案
+- Netty架构
+- 为什么使用NIO
+- Blocking vs Non-Blocking
+- JDK NIO实现的问题和Netty的解决方案
 
 ---
 
