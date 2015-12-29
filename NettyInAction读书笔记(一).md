@@ -34,14 +34,14 @@ ByteBuffer是Java NIO的基础.ByteBuffer能在堆(*heap*)上分配,也可直接
 
 ####使用NIO Selector
 NIO单个selector可对应多个连接, 有效缓解Blocking-IO一个连接一个线程的压力.使用步骤:
-	-创建一个或多个可被channel(或socket)注册的selector
-	-注册channel事件,包括
-		1. OP_ACCEPT:socket accept操作
-		2. OP_CONNECT: socket connect操作
-		3. OP_READ: 读操作
-		4. OP_WRITE: 写操作
-	-  调用Seletor.select(),阻塞直到注册事件发生
-	-  通过SelectionKey获取注册的事件和Channel, 进行后续操作
+- 创建一个或多个可被channel(或socket)注册的selector
+- 注册channel事件,包括
+	1. OP_ACCEPT:socket accept操作
+	2. OP_CONNECT: socket connect操作
+	3. OP_READ: 读操作
+	4. OP_WRITE: 写操作
+-  调用Seletor.select(),阻塞直到注册事件发生
+-  通过SelectionKey获取注册的事件和Channel, 进行后续操作
 
 ![panel](attachment/img/non-blocking-io.png)
 
