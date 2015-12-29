@@ -27,10 +27,10 @@
 ####ByteBuffer
 ByteBuffer是Java NIO的基础.ByteBuffer能在堆(*heap*)上分配,也可直接分配
 对ByteBuffer的常用操作包括:
-	1. Channel读取/写入ByteBuffer
-	2. ByteBuffer.flip(): 读写转换
-	3. ByteBuffer.clear():清空
-	4. ByteBuffer.compact(): 只清空已读部分
+- Channel读取/写入ByteBuffer
+- ByteBuffer.flip(): 读写转换
+- ByteBuffer.clear():清空
+- ByteBuffer.compact(): 只清空已读部分
 
 ####使用NIO Selector
 NIO单个selector可对应多个连接, 有效缓解Blocking-IO一个连接一个线程的压力.使用步骤:
