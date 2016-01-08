@@ -12,10 +12,10 @@ codec有:
 
 Encoder和Decoder也可放在一起, 形成Codec.Netty中提供的Codec有:
 - byte-to-message decoding and encoding: 实际相当于ByteToMessageDecoder+MessageToByteEncoder
-![panel](attachment/img/ByteToMessageCodec-method.png)
+![panel](attachment/img/7/ByteToMessageCodec-method.png)
 
 - message-to-message decoding and encoding: 实际相当于MessageToMessageDecoder+MessageToMessageEncoder
-![panel](attachment/img/MessageToMessageCodec-method.png)
+![panel](attachment/img/7/MessageToMessageCodec-method.png)
 
 ##Decoder
 Netty提供的Decoder分为三类:
@@ -25,7 +25,7 @@ Netty提供的Decoder分为三类:
 
 ###ByteToMessageDecoder
 ByteToMessageDecoder用于将bytes转换为message.
-![panel](attachment/img/ByteToMessageDecoder-method.png)
+![panel](attachment/img/7/ByteToMessageDecoder-method.png)
 [ByteToMessageDecoder方法]
 
 ###ReplayingDecoder
@@ -36,7 +36,7 @@ ReplayingDecoder是一种特殊的ByteToMessageDecoder,免去了数据解码过�
 
 ###MessageToMessageDecoder
 MessageToMessageDecoder用于消息转换
-![panel](attachment/img/MessageToMessageDecoder-method.png)
+![panel](attachment/img/7/MessageToMessageDecoder-method.png)
 [ByteToMessageDecoder方法]
 
 ##Encoder
@@ -45,10 +45,10 @@ Netty提供的Encoder分为两类:
 - message to bytes Encoder
 
 ###MessageToByteEncoder
-![panel](attachment/img/MessageToByteEecoder-method.png)
+![panel](attachment/img/7/MessageToByteEecoder-method.png)
 
 ###MessageToMessageEncoder
-![panel](attachment/img/MessageToMessageEecoder-method.png)
+![panel](attachment/img/7/MessageToMessageEecoder-method.png)
 
 ##CombinedChannelDuplexHandler
 使用Codec会降低单独使用Encoder和Decoder的灵活性, 这可以通过使用*CombinedChannelDuplexHandler*来解决此问题

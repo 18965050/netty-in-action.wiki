@@ -8,7 +8,7 @@
 
 ##Netty架构
 
-![panel](attachment/img/architecture.png)
+![panel](attachment/img/1/architecture.png)
 
 ##异步设计
 寻常异常设计的两种方式:
@@ -21,7 +21,7 @@
 1. 创建的线程数受限
 2. 使用使用线程池,复用线程等问题需要自己实现
 
-![panel](attachment/img/blocking-io.png)
+![panel](attachment/img/1/blocking-io.png)
 
 ###Non-Blocking-IO
 ####ByteBuffer
@@ -43,7 +43,7 @@ NIO单个selector可对应多个连接, 有效缓解Blocking-IO一个连接一�
 -  调用Seletor.select(),阻塞直到注册事件发生
 -  通过SelectionKey获取注册的事件和Channel, 进行后续操作
 
-![panel](attachment/img/non-blocking-io.png)
+![panel](attachment/img/1/non-blocking-io.png)
 
 ####NIO.2
 NIO.2相比于NIO,提供了*CompletionHandler*处理器(和Netty处理方式比较接近).

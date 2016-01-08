@@ -23,11 +23,11 @@
 - EventLoop和Channel是绑定在一起的
 - 每个EventLoop对应一个线程(*Thread*)
 
-![panel](attachment/img/eventloop-eventloopgroup-channel.png)
+![panel](attachment/img/3/eventloop-eventloopgroup-channel.png)
 
 - EventLoopGroup包含一个或多个EventLoop,但实际上EventLoopGroup是EventLoop的符接口
 
-![panel](attachment/img/eventloop-eventloopgroup.png)
+![panel](attachment/img/3/eventloop-eventloopgroup.png)
 
 ##BootStrap
 BootStrap用于启动,配置Netty.client使用*io.netty.bootstrap.Bootstrap*, server端使用"io.netty.bootstrap.ServerBootstrap"
@@ -44,7 +44,7 @@ BootStrap用于启动,配置Netty.client使用*io.netty.bootstrap.Bootstrap*, se
 - ChannelOutboundHandler负责数据流从应用传向远端的IO事件流,ChannelInBoundHandler负责从远端到应用的IO事件流
 - ChannelInboundHandler按在ChannelPipeline中的顺序触发, ChannelOutbound按在ChannelPipeline中的反向顺序触发
 
-![panel](attachment/img/inboundchannelhandler-outboundchannelhandler.png)
+![panel](attachment/img/3/inboundchannelhandler-outboundchannelhandler.png)
 
 ##Encoder,Decoder
 编码器(*Encoder*)和解码器(*Decoder*)实际上可看为ChannelOutboundHandler和ChannelInboundHandler.

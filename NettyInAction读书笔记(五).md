@@ -33,9 +33,9 @@ Netty Buffer API具有如下优点:
 - 随机访问index:ByteBuf.getByte(index)
 - 顺序访问index
 - Discardable bytes: 指的是已被读取过(*注意:只能是通过read开头的方法,get开头的不会修改read index *). 可通过*discardReadBytes()*方法回收(回收后, readIndex变为0, write index变小). 说明示意图如下:
-  ![panel](attachment/img/discard-before.png)
+  ![panel](attachment/img/5/discard-before.png)
 
-  ![panel](attachment/img/discard-after.png)
+  ![panel](attachment/img/5/discard-after.png)
 
 ###可读判断
 read index默认从0开始.如果读操作方法参数有ByteBuf且没有指明目标index,则write index也会变大.若read index没有可读的内容, 会抛出*IndexOutOfBoundException*异常

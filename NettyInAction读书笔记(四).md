@@ -8,7 +8,7 @@
 
 Netty采用统一的写法使得Blocking,Non-Blocking方式的传输(*Transport*)代码改动量很小
 
-![panel](attachment/img/channel-class.png)
+![panel](attachment/img/4/channel-class.png)
 [注:不同Netty版本类结构有细微差别]
 
 - Channel引用ChannelConfig对象负责Channel的参数配置,包括动态的配置
@@ -39,7 +39,7 @@ Netty支持的transport:
 ###NIO
 经典的NIO流程如下:
 
-![panel](attachment/img/nio-flow.png)
+![panel](attachment/img/4/nio-flow.png)
 
 NIO存在的问题有:
 1. 由于selector状态改变存在有延时,因此可能会造成网络吞吐量(*throughput*)不高
@@ -48,7 +48,7 @@ NIO存在的问题有:
 ###OIO
 经典的OIO流程如下:
 
-![panel](attachment/img/oio-flow.png)
+![panel](attachment/img/4/oio-flow.png)
 
 ##Local
 local transport可在JVM内使用. 也就是说使用local transport, server和client必须在同一应用中
