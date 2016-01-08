@@ -41,6 +41,7 @@ Channel,EventLoop,EventLoopGroup必须配对使用. 比如 NioServerSocketChanne
 
 ##从Channel中bootstrap另一个client
 有时候, 我们需要从一个channel中bootstrap另一个client,这通常应用在channel代理(*proxy*)或从另一个系统接收数据的情况. 
+
 我们同样可以内嵌bootstrap创建client的流程, **但可以共享channel和创建出来client的channel同一个EventLoop**,这样可避免EventLoop上下文及对应线程的切换
 
 ![panel](attachment/img/channel-eventloop-share.png)
@@ -50,4 +51,5 @@ Channel,EventLoop,EventLoopGroup必须配对使用. 比如 NioServerSocketChanne
 
 ##使用Netty ChannelOptions和attributes
 channel.attr()方法可用来存储一些用于自定义的属性
+
 ChannelOption用于配置Channel属性
