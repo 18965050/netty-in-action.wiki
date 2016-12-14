@@ -7,8 +7,8 @@
 
 ##Codec
 codec有:
-- Encoder: 编码器. 将数据从消息(*message*)转换为字节流(*bytes*).Encoder实现一般为Inbound ChannelHandler
-- Decoder: 解码器. 将数据从字节流(*bytes*)转换为消息(*message*).Decoder实现一般为Outbound ChannelHandler
+- Encoder: 编码器. 将数据从消息(*message*)转换为字节流(*bytes*).Encoder实现一般为Outbound ChannelHandler
+- Decoder: 解码器. 将数据从字节流(*bytes*)转换为消息(*message*).Decoder实现一般为Inbound ChannelHandler
 
 Encoder和Decoder也可放在一起, 形成Codec.Netty中提供的Codec有:
 - byte-to-message decoding and encoding: 实际相当于ByteToMessageDecoder+MessageToByteEncoder

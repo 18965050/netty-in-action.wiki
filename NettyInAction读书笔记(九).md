@@ -47,7 +47,7 @@ Channel,EventLoop,EventLoopGroup必须配对使用. 比如 NioServerSocketChanne
 ![panel](attachment/img/9/channel-eventloop-share.png)
 
 ##给Bootstrap添加多个ChannelHandler
-通过使用一个特殊的ChanelHandler(*ChannelInitializer*),可一次网ChannelPipeline中添加多个ChannelHandler,并删除自身
+通过使用一个特殊的ChanelHandler(*ChannelInitializer*),可一次往ChannelPipeline中添加多个ChannelHandler,并删除自身
 
 ##使用Netty ChannelOptions和attributes
 channel.attr()方法可用来存储一些用于自定义的属性

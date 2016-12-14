@@ -58,7 +58,7 @@ ChannelHandler方法:
 ###Inbound Handler
 - Inbound Handler方法:
   ![panel](attachment/img/6/inbound-channelhandler-method.png)
-- 使用Inbound Handler有一个地方需要注意:** *channelRead()*方法需负责资源的释放.尤其是Netty使用Buffer池来管理ByteBuf. 忘记了会造成内存泄露. 获取可以考虑使用*SimpleChannelInboundHandler*,其内部已经包含了资源释放的代码 ** 
+- 使用Inbound Handler有一个地方需要注意: **channelRead()方法需负责资源的释放.尤其是Netty使用Buffer池来管理ByteBuf. 忘记了会造成内存泄露. 或可以考虑使用SimpleChannelInboundHandler,其内部已经包含了资源释放的代码 ** 
 - *ChannelInitializer*是一个特殊的ChannelInboundHandler,其用于将ChannelHandler注册到ChannelPipeline中,并在ChannelPipeline删除自身
 
 ###Outbound Handler

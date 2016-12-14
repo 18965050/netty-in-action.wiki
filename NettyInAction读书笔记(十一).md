@@ -10,5 +10,5 @@
 - UDP网络传输是不可靠的(*fire and forget*)
 - 由于上述原因, UDP传输比TCP快很多
 
-UDP通信方式更多的是像订阅/发布(*pub/sub*)模式. 由于对注册者每月限制, 因此要求UDP通信一般用于安全的网络环境中
+UDP通信方式更多的是像订阅/发布(*pub/sub*)模式. 由于对注册者没有限制, 因此要求UDP通信一般用于安全的网络环境中
 ![panel](attachment/img/11/udp-application-layout.png)

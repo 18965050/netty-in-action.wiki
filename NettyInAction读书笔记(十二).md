@@ -25,7 +25,7 @@
 
 Netty3线程模型的缺陷:
 - 由于处理Outbound事件可能并发在不同线程中进行, 因此Outbound ChannelHandler处理需要同步
-- 有Outbound事件引发的Inbound事件由于在IO 线程中进行处理,因此可能会出现线程竞态(*race condition*)
+- 由Outbound事件引发的Inbound事件由于在IO 线程中进行处理,因此可能会出现线程竞态(*race condition*)
 
 ##Scheduler
 EventLoop提供了scheduler方法, 可用于定时任务执行. 其优点在于任务不在额外的线程中执行, 而在线程池分配的线程中执行

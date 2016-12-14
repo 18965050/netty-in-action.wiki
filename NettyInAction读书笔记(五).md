@@ -68,7 +68,7 @@ while (buffer.writableBytes() >= 4) {
 *ByteBuf.readerIndex(int)*和*ByteBuf.writerIndex(int)*. 注意: 无效位置会引发*IndexOutOfBoundException*异常
 
 ###分流
-*ByteBuf.duplicate(), slice(), slice(int, int),readOnly(),order(ByteOrder) *
+*ByteBuf.duplicate(), slice(), slice(int, int),readOnly(),order(ByteOrder)*
 
 ###读/写操作
 注意 *get/set* 开头的方法和 *read/write* 开头方法的区别(*get/set* 并不修改index位置, 而 *read/write* 修改index位置)

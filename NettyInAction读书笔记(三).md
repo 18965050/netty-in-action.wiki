@@ -25,7 +25,7 @@
 
 ![panel](attachment/img/3/eventloop-eventloopgroup-channel.png)
 
-- EventLoopGroup包含一个或多个EventLoop,但实际上EventLoopGroup是EventLoop的符接口
+- EventLoopGroup包含一个或多个EventLoop,但实际上EventLoopGroup是EventLoop的父接口
 
 ![panel](attachment/img/3/eventloop-eventloopgroup.png)
 
