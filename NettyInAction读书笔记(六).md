@@ -9,7 +9,7 @@
 ## ChannelPipeline
 - ChannelPipeline是ChannelHandler的容器.
 - 当实例化一个Channel的时候,一个新的ChannelPipeline就会随之生成并绑定到此Channel上. 
-- Channel再其生命周期内既不能绑定其他ChannelPipeline,也不能解绑定已绑定的ChannelPipeline
+- Channel在其生命周期内既不能绑定其他ChannelPipeline,也不能解绑定已绑定的ChannelPipeline
 - 在ChannelPipeline内, Inbound Channel按从头到尾的顺序触发,Outbound Channel按从尾到头的顺序触发
 - ChannelPipeline可动态的增/删/改其中的ChannelHandler
 - ChannelPipeline很多操作ChannelHandler的方法存在重载(*overload*)方法:多了个参数*EventExecutorGroup*. 这是由于ChannelHandler业务处理不能太耗时或阻塞, 否则会影响整体IO流程. 但这种情况又是存在的, 这样通过*EventExecutorGroup* 可将ChannelHandler移至业务线程中处理

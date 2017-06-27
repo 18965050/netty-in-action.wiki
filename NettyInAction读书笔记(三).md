@@ -14,7 +14,7 @@
 - ChannelHander: 事件处理
 - ChannelInitializer: 将ChannelHandler添加到ChannelPipeline中.其本身也是一个ChannelHandler,但在ChannelPipeline中删除
 - ChannelPipeline: ChannelHandler容器
-- Channel: 代码socket连接
+- Channel: 代表socket连接
 - EventLoop:负责触发Channel IO事件
 - EventLoopGroup:EventLoop容器
 - Future & ChannelFuture: Netty异步实现关键
