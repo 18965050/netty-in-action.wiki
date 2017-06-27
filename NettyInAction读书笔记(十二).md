@@ -7,12 +7,12 @@
 
 ---
 
-##线程模型(*Thread Model*)
+## 线程模型(*Thread Model*)
 - 单线程 Vs 多线程
 - 线程池的使用
 - 多线程的缺陷: 线程管理, 线程切换
 
-##EventLoop
+## EventLoop
 ![Netty4 线程模型](attachment/img/12/netty4-thread-model.png)
 [Netty4 线程模型]
 
@@ -27,5 +27,5 @@ Netty3线程模型的缺陷:
 - 由于处理Outbound事件可能并发在不同线程中进行, 因此Outbound ChannelHandler处理需要同步
 - 由Outbound事件引发的Inbound事件由于在IO 线程中进行处理,因此可能会出现线程竞态(*race condition*)
 
-##Scheduler
+## Scheduler
 EventLoop提供了scheduler方法, 可用于定时任务执行. 其优点在于任务不在额外的线程中执行, 而在线程池分配的线程中执行

@@ -4,7 +4,7 @@
 
 ---
 
-##Transport
+## Transport
 
 Netty采用统一的写法使得Blocking,Non-Blocking方式的传输(*Transport*)代码改动量很小
 
@@ -36,7 +36,7 @@ Netty支持的transport:
 | Local | io.netty.channel.local |JVM内通过pipe通信 |
 | Embed | io.netty.channel.embedded | 不实际进过网络, 用于测试 |
 
-###NIO
+### NIO
 经典的NIO流程如下:
 
 ![panel](attachment/img/4/nio-flow.png)
@@ -45,18 +45,18 @@ NIO存在的问题有:
 1. 由于selector状态改变存在有延时,因此可能会造成网络吞吐量(*throughput*)不高
 2. 数据存在内核空间(*core space*)-->用户空间(*user space*)的过程. 虽然可通过零拷贝(*zero-file-copy*)技术避免这一情况, 但不是所有系统都支持
 
-###OIO
+### OIO
 经典的OIO流程如下:
 
 ![panel](attachment/img/4/oio-flow.png)
 
-##Local
+## Local
 local transport可在JVM内使用. 也就是说使用local transport, server和client必须在同一应用中
 
-##Embed
+## Embed
 embed transport允许和ChannelHandler的实现进行交互, 主要用于ChannelHandler的测试
 
-##不同transport的使用说明
+## 不同transport的使用说明
 
 |  需求       |   推荐的transport    |
 | :---------- | :----------: |
